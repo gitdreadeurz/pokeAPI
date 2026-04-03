@@ -28,7 +28,6 @@ const HomePage = () => {
     const maxPokemon = 150;
     const { id } = useParams();
 
-    
 
     const fetchPokemon = async () => {
         setLoading(true);
